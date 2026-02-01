@@ -1,0 +1,153 @@
+*{box-sizing:border-box;font-family:system-ui,sans-serif}
+
+body{
+  margin:0;
+  color:#fff;
+  overflow-x:hidden;
+}
+
+/* VIDEO BACKGROUND */
+.bg-video{
+  position:fixed;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  z-index:-2;
+}
+.bg-overlay{
+  position:fixed;
+  inset:0;
+  background:linear-gradient(180deg,rgba(10,5,30,.85),rgba(5,3,15,.95));
+  backdrop-filter:blur(6px);
+  z-index:-1;
+}
+
+/* WELCOME */
+#soundStart{
+  position:fixed;
+  inset:0;
+  background:#020617;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  z-index:999;
+}
+.welcome-box{
+  background:rgba(255,255,255,.06);
+  backdrop-filter:blur(20px);
+  padding:30px;
+  border-radius:26px;
+  text-align:center;
+}
+.welcome-logo{
+  width:110px;height:110px;
+  border-radius:50%;
+  object-fit:cover;
+  margin-bottom:14px;
+}
+.start-btn{
+  margin-top:16px;
+  padding:14px;
+  width:100%;
+  border-radius:999px;
+  border:none;
+  background:#7c3aed;
+  color:#fff;
+}
+
+/* HEADER */
+header{
+  position:sticky;
+  top:0;
+  padding:14px;
+  display:flex;
+  justify-content:flex-end;
+}
+.menu-btn{
+  background:rgba(255,255,255,.15);
+  backdrop-filter:blur(10px);
+  padding:10px 14px;
+  border-radius:12px;
+}
+
+/* CONTENT */
+.wrapper{
+  max-width:420px;
+  margin:auto;
+  padding:18px;
+}
+.title-box{
+  text-align:center;
+  margin:10px 0 20px;
+}
+.title-box h1{
+  font-size:20px;
+  letter-spacing:2px;
+  color:#c4b5fd;
+}
+
+/* GLASS CARD */
+.card{
+  background:rgba(255,255,255,.08);
+  backdrop-filter:blur(20px);
+  border-radius:22px;
+  padding:20px;
+  margin-bottom:16px;
+  text-align:center;
+  box-shadow:0 20px 40px rgba(0,0,0,.5);
+}
+.pay-name{
+  font-size:18px;
+  margin-bottom:6px;
+}
+.pay-number{
+  font-size:20px;
+  letter-spacing:1px;
+}
+.pay-an{
+  font-size:12px;
+  opacity:.8;
+  margin:8px 0 14px;
+}
+.card button{
+  padding:12px 26px;
+  border-radius:14px;
+  border:none;
+  background:#7c3aed;
+  color:#fff;
+}
+.qris-img{
+  width:220px;
+  border-radius:16px;
+  margin:10px 0;
+}
+
+/* POPUP */
+.popup{
+  display:none;
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.9);
+  align-items:center;
+  justify-content:center;
+}
+.popup img{
+  width:90%;
+  max-width:420px;
+  border-radius:22px;
+}
+.popup span{
+  position:absolute;
+  top:20px;
+  right:24px;
+  font-size:28px;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  font-size:12px;
+  opacity:.7;
+  margin:24px 0;
+  }
