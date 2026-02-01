@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Payment IPUNGG SHOP</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- BACKGROUND VIDEO -->
+<video class="bg-video" autoplay muted loop playsinline>
+  <source src="https://files.catbox.moe/b2d84s.mp4" type="video/mp4">
+</video>
+<div class="bg-overlay"></div>
+
+<!-- AUDIO -->
+<audio id="bgm" loop>
+  <source src="https://files.catbox.moe/rkel3k.mp3" type="audio/mpeg">
+</audio>
+
+<!-- WELCOME -->
+<div id="soundStart">
+  <div class="welcome-box">
+    <img class="welcome-logo" src="https://nauval.cloud/download/alip-1769965155673.jpg">
+    <div class="welcome-title">WELCOME TO WEBSITE</div>
+    <div class="welcome-name">PAYMENT IPUNGG</div>
+    <button class="start-btn" onclick="startMusic()">MULAI</button>
+  </div>
+</div>
+
+<header>
+  <div class="menu-btn" onclick="toggleMenu()">☰</div>
+</header>
+
+<div class="menu" id="menu">
+  <a href="https://wa.me/628131159010" target="_blank">WhatsApp</a>
+  <a href="https://t.me/ipungg26" target="_blank">Telegram</a>
+</div>
+
+<div class="wrapper">
+
+  <div class="title-box">
+    <h1>PAYMENT IPUNGG SHOP</h1>
+  </div>
+
+  <div class="card">
+    <div class="pay-name">DANA</div>
+    <div class="pay-number" id="dana">0813-1159-010</div>
+    <div class="pay-an">A/N IPUNGG SHOP</div>
+    <button onclick="copyText('dana')">SALIN</button>
+  </div>
+
+  <div class="card">
+    <div class="pay-name">GOPAY</div>
+    <div class="pay-number" id="gopay">0838-4081-0226</div>
+    <div class="pay-an">A/N IPUNGG SHOP</div>
+    <button onclick="copyText('gopay')">SALIN</button>
+  </div>
+
+  <div class="card">
+    <div class="pay-name">QRIS</div>
+    <img class="qris-img" src="https://files.catbox.moe/iakmgb.jpg">
+    <div class="pay-an">A/N IPUNGG SHOP</div>
+    <button onclick="openQRIS()">Lihat QRIS</button>
+  </div>
+
+  <footer>
+    © 2026 IPUNGG SHOP<br>
+    website boleh di tiru rezeki jangan
+  </footer>
+
+</div>
+
+<div class="popup" id="popup">
+  <span onclick="closeQRIS()">✕</span>
+  <img src="https://files.catbox.moe/iakmgb.jpg">
+</div>
+
+<script>
+function startMusic(){
+  const a=document.getElementById("bgm");
+  a.volume=0.7;
+  a.play();
+  document.getElementById("soundStart").style.display="none";
+}
+function copyText(id){
+  navigator.clipboard.writeText(document.getElementById(id).innerText);
+}
+function toggleMenu(){
+  const m=document.getElementById("menu");
+  m.style.display=m.style.display==="block"?"none":"block";
+}
+function openQRIS(){document.getElementById("popup").style.display="flex";}
+function closeQRIS(){document.getElementById("popup").style.display="none";}
+</script>
+
+</body>
+  </html>
